@@ -1,0 +1,1 @@
+{% if post.category.is_published %}<a class="genre" href="{% url 'blog:category_posts' post.category.slug %}">{{ post.category.title }}</a>{% elif post.category %}{{ post.category.title }}{% endif %}

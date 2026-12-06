@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Каталог книг{% endblock %}
+{% block content %}
+<h1>Каталог книг</h1>
+<form class="search" method="get">
+<label>Поиск по каталогу<input class="form-control" type="search" name="q" value="{{ query }}" placeholder="Название, автор, издательство или тема"></label>
+<label>Жанр<select class="form-select" name="genre"><option value="">Все жанры</option>
+{% for category in categories %}<option value="{{ category.slug }}" {% if genre == category.slug %}selected{% endif %}>{{ category.title }}</option>{% endfor %}
+</select></label><button class="btn btn-primary">Найти</button></form>
+<p class="text-muted">Найдено книг: {{ page_obj.paginator.count }}</p>
+{% include "includes/book_list.html" %}
+{% endblock %}

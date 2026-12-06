@@ -1,0 +1,4 @@
+<section class="books" aria-label="Список книг">
+{% for post in page_obj %}<article>{% include "includes/post_card.html" %}</article>
+{% empty %}<p>Книг пока нет.</p>{% endfor %}</section>
+{% include "includes/paginator.html" %}

@@ -1,0 +1,7 @@
+{% if post.image %}<img class="cover" src="{{ post.image.url }}" alt="Обложка книги «{{ post.title }}»">{% endif %}
+{% include "includes/category_link.html" %}
+<h2><a href="{% url 'blog:post_detail' post.id %}">{{ post.title }}</a></h2>
+<p>{{ post.writer }}{% if post.publisher %} · {{ post.publisher }}{% endif %}</p>
+<p>{{ post.text|truncatewords:18 }}</p>
+{% include "includes/book_meta.html" %}
+<a href="{% url 'blog:post_detail' post.id %}#comments">Комментарии ({{ post.comment_count }})</a>

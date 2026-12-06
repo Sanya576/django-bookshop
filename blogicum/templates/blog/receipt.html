@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% load django_bootstrap5 %}
+{% block title %}Приёмка книги{% endblock %}
+{% block content %}<div class="sheet"><h1>Приёмка книги</h1><p>{{ post.title }}</p>
+<form method="post">{% csrf_token %}{% bootstrap_form form %}
+<button class="btn btn-primary">Принять на стеллаж</button></form></div>{% endblock %}

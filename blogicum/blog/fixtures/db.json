@@ -1,0 +1,397 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "username": "knigoved",
+      "password": "!",
+      "first_name": "Анна",
+      "last_name": "Книжная",
+      "date_joined": "2025-01-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 1,
+    "fields": {
+      "title": "Приключения",
+      "slug": "adventures",
+      "description": "Путешествия, открытия и испытания вдали от дома.",
+      "is_published": true,
+      "created_at": "2025-01-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.location",
+    "pk": 1,
+    "fields": {
+      "name": "Зал 1 · Стеллаж 1",
+      "is_published": true,
+      "created_at": "2025-01-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 2,
+    "fields": {
+      "title": "Классика",
+      "slug": "classics",
+      "description": "Романы и повести русской классики.",
+      "is_published": true,
+      "created_at": "2025-01-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.location",
+    "pk": 2,
+    "fields": {
+      "name": "Зал 1 · Стеллаж 2",
+      "is_published": true,
+      "created_at": "2025-01-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.category",
+    "pk": 3,
+    "fields": {
+      "title": "Фантастика",
+      "slug": "fiction",
+      "description": "Научные открытия, необычные машины и возможное будущее.",
+      "is_published": true,
+      "created_at": "2025-01-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.location",
+    "pk": 3,
+    "fields": {
+      "name": "Зал 1 · Стеллаж 3",
+      "is_published": true,
+      "created_at": "2025-01-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 1,
+    "fields": {
+      "title": "Робинзон Крузо",
+      "writer": "Даниэль Дефо",
+      "publisher": "Северная полка",
+      "text": "Моряк обустраивает дом на необитаемом острове.",
+      "author": 1,
+      "category": 1,
+      "location": 1,
+      "is_published": true,
+      "created_at": "2025-03-01T04:00:00Z",
+      "pub_date": "2025-03-01T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 1,
+    "fields": {
+      "post": 1,
+      "quantity": 2,
+      "location": 1,
+      "received_at": "2025-03-01T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 2,
+    "fields": {
+      "title": "Остров сокровищ",
+      "writer": "Роберт Льюис Стивенсон",
+      "publisher": "Лист",
+      "text": "Юнга Джим отправляется в море с картой пиратских сокровищ.",
+      "author": 1,
+      "category": 1,
+      "location": 1,
+      "is_published": true,
+      "created_at": "2025-03-02T04:00:00Z",
+      "pub_date": "2025-03-02T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 2,
+    "fields": {
+      "post": 2,
+      "quantity": 3,
+      "location": 1,
+      "received_at": "2025-03-02T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 3,
+    "fields": {
+      "title": "Дети капитана Гранта",
+      "writer": "Жюль Верн",
+      "publisher": "Северная полка",
+      "text": "Загадка послания в бутылке ведёт экспедицию через три континента.",
+      "author": 1,
+      "category": 1,
+      "location": 1,
+      "is_published": true,
+      "created_at": "2025-03-03T04:00:00Z",
+      "pub_date": "2025-03-03T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 3,
+    "fields": {
+      "post": 3,
+      "quantity": 4,
+      "location": 1,
+      "received_at": "2025-03-03T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 4,
+    "fields": {
+      "title": "Вокруг света за восемьдесят дней",
+      "writer": "Жюль Верн",
+      "publisher": "Лист",
+      "text": "Англичанин заключает пари и отправляется в кругосветное путешествие.",
+      "author": 1,
+      "category": 1,
+      "location": 1,
+      "is_published": true,
+      "created_at": "2025-03-04T04:00:00Z",
+      "pub_date": "2025-03-04T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 4,
+    "fields": {
+      "post": 4,
+      "quantity": 1,
+      "location": 1,
+      "received_at": "2025-03-04T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 5,
+    "fields": {
+      "title": "Капитанская дочка",
+      "writer": "Александр Пушкин",
+      "publisher": "Северная полка",
+      "text": "Молодой офицер Гринёв прибывает в Белогорскую крепость.",
+      "author": 1,
+      "category": 2,
+      "location": 2,
+      "is_published": true,
+      "created_at": "2025-03-05T04:00:00Z",
+      "pub_date": "2025-03-05T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 5,
+    "fields": {
+      "post": 5,
+      "quantity": 2,
+      "location": 2,
+      "received_at": "2025-03-05T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 6,
+    "fields": {
+      "title": "Дубровский",
+      "writer": "Александр Пушкин",
+      "publisher": "Лист",
+      "text": "Ссора соседей меняет судьбу двух помещичьих семей.",
+      "author": 1,
+      "category": 2,
+      "location": 2,
+      "is_published": true,
+      "created_at": "2025-03-06T04:00:00Z",
+      "pub_date": "2025-03-06T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 6,
+    "fields": {
+      "post": 6,
+      "quantity": 3,
+      "location": 2,
+      "received_at": "2025-03-06T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 7,
+    "fields": {
+      "title": "Ася",
+      "writer": "Иван Тургенев",
+      "publisher": "Северная полка",
+      "text": "В маленьком городе на Рейне рассказчик знакомится с братом и сестрой.",
+      "author": 1,
+      "category": 2,
+      "location": 2,
+      "is_published": true,
+      "created_at": "2025-03-07T04:00:00Z",
+      "pub_date": "2025-03-07T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 7,
+    "fields": {
+      "post": 7,
+      "quantity": 4,
+      "location": 2,
+      "received_at": "2025-03-07T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 8,
+    "fields": {
+      "title": "Отцы и дети",
+      "writer": "Иван Тургенев",
+      "publisher": "Лист",
+      "text": "Два выпускника университета гостят у родителей и спорят о будущем.",
+      "author": 1,
+      "category": 2,
+      "location": 2,
+      "is_published": true,
+      "created_at": "2025-03-08T04:00:00Z",
+      "pub_date": "2025-03-08T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 8,
+    "fields": {
+      "post": 8,
+      "quantity": 1,
+      "location": 2,
+      "received_at": "2025-03-08T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 9,
+    "fields": {
+      "title": "Обломов",
+      "writer": "Иван Гончаров",
+      "publisher": "Северная полка",
+      "text": "Встречи со Штольцем и Ольгой меняют привычную жизнь Ильи Ильича.",
+      "author": 1,
+      "category": 2,
+      "location": 2,
+      "is_published": true,
+      "created_at": "2025-03-09T04:00:00Z",
+      "pub_date": "2025-03-09T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 9,
+    "fields": {
+      "post": 9,
+      "quantity": 2,
+      "location": 2,
+      "received_at": "2025-03-09T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 10,
+    "fields": {
+      "title": "Машина времени",
+      "writer": "Герберт Уэллс",
+      "publisher": "Лист",
+      "text": "Изобретатель переносится в далёкое будущее Земли.",
+      "author": 1,
+      "category": 3,
+      "location": 3,
+      "is_published": true,
+      "created_at": "2025-03-10T04:00:00Z",
+      "pub_date": "2025-03-10T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 10,
+    "fields": {
+      "post": 10,
+      "quantity": 3,
+      "location": 3,
+      "received_at": "2025-03-10T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 11,
+    "fields": {
+      "title": "Человек-невидимка",
+      "writer": "Герберт Уэллс",
+      "publisher": "Северная полка",
+      "text": "После научного эксперимента физик пытается жить среди людей.",
+      "author": 1,
+      "category": 3,
+      "location": 3,
+      "is_published": true,
+      "created_at": "2025-03-11T04:00:00Z",
+      "pub_date": "2025-03-11T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 11,
+    "fields": {
+      "post": 11,
+      "quantity": 4,
+      "location": 3,
+      "received_at": "2025-03-11T04:00:00Z"
+    }
+  },
+  {
+    "model": "blog.post",
+    "pk": 12,
+    "fields": {
+      "title": "Двадцать тысяч лье под водой",
+      "writer": "Жюль Верн",
+      "publisher": "Лист",
+      "text": "Морская экспедиция продолжается на борту подводного корабля капитана Немо.",
+      "author": 1,
+      "category": 3,
+      "location": 3,
+      "is_published": true,
+      "created_at": "2025-03-12T04:00:00Z",
+      "pub_date": "2025-03-12T04:00:00Z",
+      "image": ""
+    }
+  },
+  {
+    "model": "blog.receipt",
+    "pk": 12,
+    "fields": {
+      "post": 12,
+      "quantity": 1,
+      "location": 3,
+      "received_at": "2025-03-12T04:00:00Z"
+    }
+  }
+]

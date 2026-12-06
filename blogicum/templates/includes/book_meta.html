@@ -1,0 +1,3 @@
+<p class="meta">{{ post.pub_date|date:"d E Y, H:i" }} · <a href="{% url 'blog:profile' post.author.username %}">@{{ post.author.username }}</a>
+{% if post.location.is_published %} · {{ post.location.name }}{% endif %}
+{% if not post.is_published or not post.category.is_published %} · Скрыто{% elif post.is_scheduled %} · Отложено{% endif %}</p>
